@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+  <title>Tết 2026 - Lì Xì May Mắn</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NHẠC NỀN -->
+<audio id="bgMusic" loop>
+  <source src="assets/music.mp3" type="audio/mp3">
+</audio>
+
+
+  <!-- ÂM THANH PHÁO HOA -->
+  <audio id="fireSound">
+    <source src="assets/firework.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>  </h1>
+    <h2>  </h2>
+    <h3>  </h3>
+    <h4>  </h4>
+  </div>
+
+  <!-- FORM NHẬP TÊN -->
+  <div class="nameBox" id="nameBox">
+    <p>Nhập tên vào đây nhận lì xì nha 😎</p>
+    <input type="text" id="username" placeholder="Chỗ này..." />
+    <button id="startBtn">Chốt kèo</button>
+  </div>
+
+  <!-- GIAO DIỆN LÌ XÌ -->
+  <div class="lixiBox hidden" id="lixiBox">
+
+    <img id="lixiImg" src="assets/lixiclose.png" alt="Lì xì">
+
+    <div class="energyWrap">
+      <div class="energyBar">
+        <div id="energyFill"></div>
+      </div>
+
+      <p>Bạn có muốn mở không ? 😁😁😁</p>
+      <button id="openBtn">KHÔNG</button>
+    </div>
+
+  </div>
+
+  <!-- KẾT QUẢ -->
+  <div class="resultBox hidden" id="resultBox">
+    <h2>Ái chà...Khá quá nhò 😗</h2>
+    <p id="rewardText"></p>
+  </div>
+
+  <!-- PHÁO HOA -->
+  <canvas id="fireworks"></canvas>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
