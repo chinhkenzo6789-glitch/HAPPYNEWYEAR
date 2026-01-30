@@ -102,7 +102,7 @@ function randomReward() {
   let rand = Math.random() * 100;
 
   if (rand < 55)
-    return "Chúc bạn năm mới mạnh khỏe, may mắn và luôn hạnh phúc ❤️";
+    return "Chúc bạn năm mới mạnh khỏe, may mắn và luôn hạnh phúc, Mã Đáo Thành DEAL❤️";
 
   if (rand < 75)
     return "🎁 Bạn trúng 10.000đ";
